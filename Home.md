@@ -18,15 +18,15 @@
 다양한 이웃사이의 기능을 확인하고 사용해 보세요.
 
 
-### 1. [긴급 호출 기능](https://github.com/among-neighbors/AN-backend/wiki/%5B%EA%B8%B0%EB%8A%A5%5D-%EA%B8%B4%EA%B8%89-%ED%98%B8%EC%B6%9C-%EA%B8%B0%EB%8A%A5)
+### 1. [긴급 호출 기능](https://github.com/among-neighbors/AN-backend/wiki/%5B%EA%B8%B0%EB%8A%A5%5D-%EA%B8%B4%EA%B8%89-%ED%98%B8%EC%B6%9C)
 
-### 2. [동적 인터페이스 기능](https://github.com/among-neighbors/AN-backend/wiki/%5B%EA%B8%B0%EB%8A%A5%5D-%EB%8F%99%EC%A0%81-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B8%B0%EB%8A%A5)
+### 2. [동적 인터페이스 기능](https://github.com/among-neighbors/AN-backend/wiki/%5B%EA%B8%B0%EB%8A%A5%5D-%EB%8F%99%EC%A0%81-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
 
-### 3. [계정/프로필 기능](https://github.com/among-neighbors/AN-backend/wiki/%5B%EA%B8%B0%EB%8A%A5%5D-%EA%B3%84%EC%A0%95-%ED%94%84%EB%A1%9C%ED%95%84-%EA%B8%B0%EB%8A%A5)
+### 3. [계정/프로필 기능](https://github.com/among-neighbors/AN-backend/wiki/%5B%EA%B8%B0%EB%8A%A5%5D-%EA%B3%84%EC%A0%95-%ED%94%84%EB%A1%9C%ED%95%84)
 
-### 4. [민원/공지사항 기능](https://github.com/among-neighbors/AN-backend/wiki/%5B%EA%B8%B0%EB%8A%A5%5D-%EB%AF%BC%EC%9B%90-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EA%B8%B0%EB%8A%A5)
+### 4. [민원/공지사항 기능](https://github.com/among-neighbors/AN-backend/wiki/%5B%EA%B8%B0%EB%8A%A5%5D-%EB%AF%BC%EC%9B%90-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD)
 
-### 5. [커뮤니티 기능](https://github.com/among-neighbors/AN-backend/wiki/%5BAPI%5D-%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0)
+### 5. [커뮤니티 기능](https://github.com/among-neighbors/AN-backend/wiki/%5B%EA%B8%B0%EB%8A%A5%5D-%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0)
 
 
 ---
