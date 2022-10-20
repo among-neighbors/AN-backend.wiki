@@ -21,7 +21,7 @@ mail | string | 인증 코드를 보낼 메일 | O
 </code></pre>
 <p><strong><strong><strong><strong><strong><strong><strong><strong>Response: 성공</strong></strong></strong></strong></strong></strong></strong></strong></p>
 <pre><code class="language-bash">{
-	&quot;성공적으로 메일이 발송되었습니다.&quot;
+  &quot;성공적으로 메일이 발송되었습니다.&quot;
 }
 </code></pre>
 <h1>인증 메일 재발송</h1>
@@ -47,6 +47,6 @@ email | string | 인증 코드를 다시 보낼 메일 | O
 </code></pre>
 <p><strong><strong><strong><strong><strong><strong><strong><strong>Response: 성공</strong></strong></strong></strong></strong></strong></strong></strong></p>
 <pre><code class="language-bash">{
-	&quot;성공적으로 메일이 발송되었습니다.&quot;
+  &quot;성공적으로 메일이 발송되었습니다.&quot;
 }
 </code></pre>
