@@ -39,20 +39,4 @@
 
 [Contributing Guideline](https://github.com/among-neighbors/AN-backend/blob/main/CONTRIBUTING.md)
 
----
-
-## Contributors
-
-### 클라이언트
-| Name |GitHub|Email|
-|------|---|---|
-| 김민지  |[wlwl1011](https://github.com/wlwl1011)|minji001011@naver.com|
-| 최윤석  |[Yoonlang](https://github.com/Yoonlang)|cdt9473@gmail.com|
-
-### 서버
-| Name |GitHub|Email|
-|------|---|---|
-| 박상현  |[PPakSang](https://github.com/PPakSang)|sanghyun-dev@naver.com|
-| 황아영  |[dkdud9261](https://github.com/dkdud9261)|ayxxng73@gmail.com|
-
 
