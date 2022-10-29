@@ -1,6 +1,6 @@
 # 소개
 
-![image](https://user-images.githubusercontent.com/51109514/189318228-65c3c8e1-624d-4a3d-aaa4-946f0c0d2daa.png)
+<img width="157" alt="logo" src="https://user-images.githubusercontent.com/67043922/198819121-a233bdb8-7765-45ab-a3a4-386b9e3620cf.png">
 
 > 소중한 이웃과 함께하는 이웃사이
 
